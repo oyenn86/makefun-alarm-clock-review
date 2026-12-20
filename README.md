@@ -9,15 +9,16 @@ make.fun's "Funniest One-Line Alarm Clock Review" bounty ($2.01 in USDC).
 
 ## The entry
 
-> Five stars: my alarm clock glows like a bedside lighthouse all night,
-> then screams at 6:30; snooze is a nine-minute apology.
+> One star: my alarm clock lets me hit snooze like we're renegotiating
+> a treaty, then invades again at 6:09.
 
 ## Why it works
 
-It is a review first -- a five-star verdict -- of one specific clock:
-the bedside glow, the exact 6:30 scream, the snooze button. The joke
-is that the praise and the complaint are identical, and "a nine-minute
-apology" reframes snooze as the clock saying sorry without changing.
+It is a review first -- a one-star verdict -- of one specific clock:
+its snooze button and the exact 6:09 return (a 6:00 alarm plus one
+snooze). The joke reframes snoozing as diplomacy between hostile
+parties, then betrays it: the clock was never negotiating, it was
+just reloading. No Monday clichés, no wasted words.
 
 ## Run it
 
@@ -29,7 +30,7 @@ cat /output/entry.txt
 `main.py` writes the line to `/output/entry.txt` (or
 `$MAKEFUN_OUTPUT_DIR/entry.txt` when set), asserting the 140-character
 cap and single-line shape first. Python standard library only, no
-network. The line is 124 characters, UTF-8, and rerunning `main.py`
+network. The line is 106 characters, UTF-8, and rerunning `main.py`
 produces byte-identical output.
 
 ## License
